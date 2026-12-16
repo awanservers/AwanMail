@@ -1,0 +1,25 @@
+{
+  "name": "awanmail",
+  "version": "1.1.0",
+  "description": "AwanMail: inbox email pribadi untuk domain sendiri, jalan gratis di Cloudflare Workers + D1 + Email Routing.",
+  "main": "src/worker.js",
+  "scripts": {
+    "test": "vitest run",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 migrations apply awanmail-db --remote"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "email-routing",
+    "d1",
+    "inbox"
+  ],
+  "author": "AwanServers",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.1",
+    "wrangler": "^4.169.1"
+  },
+  "private": true
+}
